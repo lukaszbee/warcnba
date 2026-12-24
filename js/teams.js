@@ -1,0 +1,36 @@
+export const NBA_TEAMS = [
+  { id: 1610612737, abbr: 'ATL', name: 'Hawks', city: 'Atlanta', conference: 'East', primaryColor: '#E03A3E', secondaryColor: '#C1D32F', logo: 'assets/logos/atl.svg' },
+  { id: 1610612738, abbr: 'BOS', name: 'Celtics', city: 'Boston', conference: 'East', primaryColor: '#007A33', secondaryColor: '#BA9653', logo: 'assets/logos/bos.svg' },
+  { id: 1610612751, abbr: 'BKN', name: 'Nets', city: 'Brooklyn', conference: 'East', primaryColor: '#222222', secondaryColor: '#FFFFFF', logo: 'assets/logos/bkn.svg' },
+  { id: 1610612766, abbr: 'CHA', name: 'Hornets', city: 'Charlotte', conference: 'East', primaryColor: '#00788C', secondaryColor: '#1D1160', logo: 'assets/logos/cha.svg' },
+  { id: 1610612741, abbr: 'CHI', name: 'Bulls', city: 'Chicago', conference: 'East', primaryColor: '#CE1141', secondaryColor: '#111111', logo: 'assets/logos/chi.svg' },
+  { id: 1610612739, abbr: 'CLE', name: 'Cavaliers', city: 'Cleveland', conference: 'East', primaryColor: '#860038', secondaryColor: '#FDBB30', logo: 'assets/logos/cle.svg' },
+  { id: 1610612742, abbr: 'DAL', name: 'Mavericks', city: 'Dallas', conference: 'West', primaryColor: '#00538C', secondaryColor: '#B8C4CA', logo: 'assets/logos/dal.svg' },
+  { id: 1610612743, abbr: 'DEN', name: 'Nuggets', city: 'Denver', conference: 'West', primaryColor: '#0E2240', secondaryColor: '#FEC524', logo: 'assets/logos/den.svg' },
+  { id: 1610612765, abbr: 'DET', name: 'Pistons', city: 'Detroit', conference: 'East', primaryColor: '#C8102E', secondaryColor: '#1D42BA', logo: 'assets/logos/det.svg' },
+  { id: 1610612744, abbr: 'GSW', name: 'Warriors', city: 'Golden State', conference: 'West', primaryColor: '#1D428A', secondaryColor: '#FFC72C', logo: 'assets/logos/gsw.svg' },
+  { id: 1610612745, abbr: 'HOU', name: 'Rockets', city: 'Houston', conference: 'West', primaryColor: '#CE1141', secondaryColor: '#C4CED4', logo: 'assets/logos/hou.svg' },
+  { id: 1610612754, abbr: 'IND', name: 'Pacers', city: 'Indiana', conference: 'East', primaryColor: '#002D62', secondaryColor: '#FDBB30', logo: 'assets/logos/ind.svg' },
+  { id: 1610612746, abbr: 'LAC', name: 'Clippers', city: 'LA', conference: 'West', primaryColor: '#C8102E', secondaryColor: '#1D428A', logo: 'assets/logos/lac.svg' },
+  { id: 1610612747, abbr: 'LAL', name: 'Lakers', city: 'Los Angeles', conference: 'West', primaryColor: '#552583', secondaryColor: '#FDB927', logo: 'assets/logos/lal.svg' },
+  { id: 1610612763, abbr: 'MEM', name: 'Grizzlies', city: 'Memphis', conference: 'West', primaryColor: '#5D76A9', secondaryColor: '#12173F', logo: 'assets/logos/mem.svg' },
+  { id: 1610612748, abbr: 'MIA', name: 'Heat', city: 'Miami', conference: 'East', primaryColor: '#98002E', secondaryColor: '#F9A01B', logo: 'assets/logos/mia.svg' },
+  { id: 1610612749, abbr: 'MIL', name: 'Bucks', city: 'Milwaukee', conference: 'East', primaryColor: '#00471B', secondaryColor: '#EEE1C6', logo: 'assets/logos/mil.svg' },
+  { id: 1610612750, abbr: 'MIN', name: 'Timberwolves', city: 'Minnesota', conference: 'West', primaryColor: '#0C2340', secondaryColor: '#78BE20', logo: 'assets/logos/min.svg' },
+  { id: 1610612740, abbr: 'NOP', name: 'Pelicans', city: 'New Orleans', conference: 'West', primaryColor: '#0C2340', secondaryColor: '#C8102E', logo: 'assets/logos/nop.svg' },
+  { id: 1610612752, abbr: 'NYK', name: 'Knicks', city: 'New York', conference: 'East', primaryColor: '#006BB6', secondaryColor: '#F58426', logo: 'assets/logos/nyk.svg' },
+  { id: 1610612760, abbr: 'OKC', name: 'Thunder', city: 'Oklahoma City', conference: 'West', primaryColor: '#007AC1', secondaryColor: '#EF3B24', logo: 'assets/logos/okc.svg' },
+  { id: 1610612753, abbr: 'ORL', name: 'Magic', city: 'Orlando', conference: 'East', primaryColor: '#0077C0', secondaryColor: '#C4CED4', logo: 'assets/logos/orl.svg' },
+  { id: 1610612755, abbr: 'PHI', name: '76ers', city: 'Philadelphia', conference: 'East', primaryColor: '#006BB6', secondaryColor: '#ED174C', logo: 'assets/logos/phi.svg' },
+  { id: 1610612756, abbr: 'PHX', name: 'Suns', city: 'Phoenix', conference: 'West', primaryColor: '#1D1160', secondaryColor: '#E56020', logo: 'assets/logos/phx.svg' },
+  { id: 1610612757, abbr: 'POR', name: 'Trail Blazers', city: 'Portland', conference: 'West', primaryColor: '#E03A3E', secondaryColor: '#222222', logo: 'assets/logos/por.svg' },
+  { id: 1610612758, abbr: 'SAC', name: 'Kings', city: 'Sacramento', conference: 'West', primaryColor: '#5A2D81', secondaryColor: '#63727A', logo: 'assets/logos/sac.svg' },
+  { id: 1610612759, abbr: 'SAS', name: 'Spurs', city: 'San Antonio', conference: 'West', primaryColor: '#4A5568', secondaryColor: '#C4CED4', logo: 'assets/logos/sas.svg' },
+  { id: 1610612761, abbr: 'TOR', name: 'Raptors', city: 'Toronto', conference: 'East', primaryColor: '#CE1141', secondaryColor: '#111111', logo: 'assets/logos/tor.svg' },
+  { id: 1610612762, abbr: 'UTA', name: 'Jazz', city: 'Utah', conference: 'West', primaryColor: '#002B5C', secondaryColor: '#F9A01B', logo: 'assets/logos/uta.svg' },
+  { id: 1610612764, abbr: 'WAS', name: 'Wizards', city: 'Washington', conference: 'East', primaryColor: '#002B5C', secondaryColor: '#E31837', logo: 'assets/logos/was.svg' },
+];
+
+export function getTeamByAbbr(abbr) {
+  return NBA_TEAMS.find((team) => team.abbr === abbr) ?? NBA_TEAMS[0];
+}

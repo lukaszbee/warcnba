@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warcaby NBA — Klasyczne 8×8</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">NBA</span>
+        <div>
+          <h1>Warcaby NBA</h1>
+          <p class="subtitle">Klasyczne 8×8 • 30 drużyn</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions" id="game-controls" hidden>
+        <button type="button" class="btn btn-ghost" id="btn-view-mode" aria-pressed="true" title="Przełącz widok 2D / lekki 3D">
+          Widok: 3D
+        </button>
+        <button type="button" class="btn btn-ghost" id="btn-sound" aria-pressed="false" title="Włącz lub wycisz dźwięk">
+          Dźwięk: ON
+        </button>
+        <button type="button" class="btn btn-ghost" id="btn-restart">Reset</button>
+        <button type="button" class="btn btn-secondary" id="btn-lobby">Zmień drużyny</button>
+      </div>
+    </header>
+
+    <!-- LOBBY / SETUP -->
+    <main id="setup-screen" class="setup-screen">
+      <section class="setup-panel">
+        <div class="mode-bar">
+          <div class="control-group">
+            <span class="control-label">Tryb gry</span>
+            <div class="segmented" role="group" aria-label="Tryb gry">
+              <button type="button" class="seg-btn is-active" data-mode="ai">vs Komputer</button>
+              <button type="button" class="seg-btn" data-mode="pvp">2 Graczy</button>
+            </div>
+          </div>
+
+          <div class="control-group" id="difficulty-group">
+            <span class="control-label">Poziom AI</span>
+            <div class="segmented" role="group" aria-label="Poziom trudności komputera">
+              <button type="button" class="seg-btn" data-difficulty="easy">Łatwy</button>
+              <button type="button" class="seg-btn is-active" data-difficulty="medium">Średni</button>
+              <button type="button" class="seg-btn" data-difficulty="hard">Trudny</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <span class="control-label">Konferencja</span>
+            <div class="segmented" role="group" aria-label="Filtr konferencji">
+              <button type="button" class="seg-btn is-active" data-conf="ALL">Wszystkie (30)</button>
+              <button type="button" class="seg-btn" data-conf="East">Wschód (15)</button>
+              <button type="button" class="seg-btn" data-conf="West">Zachód (15)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="matchup-preview">
+          <div class="preview-card" id="preview-p1"></div>
+          <div class="vs-pill">VS</div>
+          <div class="preview-card" id="preview-p2"></div>
+        </div>
+
+        <div class="pickers-grid">
+          <section class="picker-col">
+            <div class="picker-header">
+              <h2>Gracz 1 (Dół)</h2>
+              <button type="button" class="btn btn-small" id="btn-random-p1">Losuj</button>
+            </div>
+            <div class="team-grid" id="team-grid-p1" role="listbox" aria-label="Wybór drużyny Gracza 1"></div>
+          </section>
+
+          <section class="picker-col">
+            <div class="picker-header">
+              <h2 id="p2-picker-title">Komputer (Góra)</h2>
+              <button type="button" class="btn btn-small" id="btn-random-p2">Losuj</button>
+            </div>
+            <div class="team-grid" id="team-grid-p2" role="listbox" aria-label="Wybór drużyny Gracza 2"></div>
+          </section>
+        </div>
+
+        <div class="setup-footer">
+          <p class="rules-hint">
+            Zasady: klasyczne 8×8 • obowiązkowe bicie (maksymalna liczba) • bicie do tyłu • latająca damka.
+          </p>
+          <button type="button" class="btn btn-primary btn-start" id="btn-start">
+            Rozpocznij mecz
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- GAME SCREEN -->
+    <main id="game-screen" class="game-screen" hidden>
+      <section class="hud" aria-label="Status gry">
+        <div class="player-card" id="hud-p1"></div>
+        <div class="turn-status" id="turn-status" role="status" aria-live="polite"></div>
+        <div class="player-card" id="hud-p2"></div>
+      </section>
+
+      <section class="board-stage is-3d" id="board-stage" aria-label="Plansza warcabów">
+        <div class="board-frame">
+          <div class="board" id="board" role="grid" aria-label="Plansza 8 na 8"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="gameover-dialog" class="gameover-dialog">
+    <div class="dialog-content">
+      <div class="dialog-logo-wrap" id="dialog-logo"></div>
+      <h2 id="dialog-title">Koniec meczu!</h2>
+      <p id="dialog-subtitle"></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-primary" id="btn-rematch">Rewanż</button>
+        <button type="button" class="btn btn-secondary" id="btn-dialog-lobby">Zmień drużyny</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
