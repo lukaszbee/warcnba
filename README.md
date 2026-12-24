@@ -37,14 +37,13 @@ Zainstaluj rozszerzenie **Live Server**, kliknij prawym na `index.html` -> **Ope
 
 ---
 
-## Wdrożenie na Cloudflare Pages (darmowy hosting bez backendu)
-1. Zaloguj się do **Cloudflare Dashboard** -> *Workers & Pages* -> *Create* -> *Pages* -> *Connect to Git*.
-2. Wybierz repozytorium `lukaszbee/warcnba`.
+## Wdrożenie na Cloudflare (Workers Static Assets + GitHub auto-deploy)
+1. Zaloguj się do **Cloudflare Dashboard** -> *Workers & Pages* -> *Create* -> *Import a repository*.
+2. Połącz konto GitHub i wybierz repozytorium `lukaszbee/warcnba`.
 3. Ustawienia buildu:
-   - **Framework preset:** `None`
    - **Build command:** *(zostaw puste)*
-   - **Build output directory:** `/`
-4. Kliknij **Save and Deploy**.
+   - **Deploy command:** `npx wrangler deploy` *(domyślne)*
+4. Kliknij **Deploy** — konfiguracja (`wrangler.jsonc` + `.assetsignore`) jest już w repo. Każdy `git push` na `main` wdroży nową wersję automatycznie.
 
 ---
 

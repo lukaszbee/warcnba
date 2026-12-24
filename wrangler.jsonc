@@ -1,0 +1,13 @@
+{
+  "name": "warcnba",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "."
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
